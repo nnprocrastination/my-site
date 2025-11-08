@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>三国战记 - 迷你版</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="game-shell">
+      <header class="game-header">
+        <h1>三国战记 · 像素武将对决</h1>
+        <p class="tagline">操控武将在长坂坡奋战，击败来犯的曹军先锋！</p>
+      </header>
+      <main class="game-area">
+        <section class="hud">
+          <div class="hud-row">
+            <div class="player-info">
+              <h2>赵云</h2>
+              <div class="health-bar" data-role="player">
+                <span class="label">生命</span>
+                <div class="bar">
+                  <div class="fill"></div>
+                </div>
+              </div>
+              <p class="combo" id="playerCombo">连击：0</p>
+            </div>
+            <div class="status-display">
+              <p id="gameStatus">按空格开始战斗</p>
+              <button id="restartBtn" class="hidden">再战一场</button>
+            </div>
+            <div class="enemy-info">
+              <h2>张辽</h2>
+              <div class="health-bar" data-role="enemy">
+                <span class="label">生命</span>
+                <div class="bar">
+                  <div class="fill"></div>
+                </div>
+              </div>
+              <p class="combo" id="enemyMood">士气：稳定</p>
+            </div>
+          </div>
+        </section>
+        <canvas id="battlefield" width="900" height="500" aria-label="战场画面"></canvas>
+        <section class="controls">
+          <h3>操作说明</h3>
+          <ul>
+            <li>← →：移动</li>
+            <li>↑：跳跃</li>
+            <li>空格：出枪攻击</li>
+          </ul>
+        </section>
+      </main>
+      <footer class="game-footer">
+        <p>向经典街机《三国战记》致敬的浏览器小游戏。</p>
+      </footer>
+    </div>
+    <script src="scripts.js"></script>
+  </body>
+</html>
